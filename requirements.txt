@@ -1,0 +1,5 @@
+python-telegram-bot==21.7
+Telethon==1.42.0
+cryptography>=44.0.0,<47.0.0
+py-tgcalls==2.2.11
+pymongo[srv]>=4.9.0,<5.0.0
